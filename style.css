@@ -2045,3 +2045,19 @@ footer {
     }
 
 }
+
+/* ================= BLOG WELCOME PAGE ================= */
+
+.blog-welcome-actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.blog-platform-note {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #68706b;
+    text-align: center;
+}
+
