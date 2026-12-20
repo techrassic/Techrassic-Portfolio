@@ -153,6 +153,8 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
     }
-
+// Automatically update copyright year
+document.getElementById("current-year").textContent =
+    new Date().getFullYear();
 });
    
