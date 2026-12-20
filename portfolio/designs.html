@@ -9,259 +9,362 @@
     <title>Design Portfolio | TECHRASSIC</title>
 
     <link rel="stylesheet" href="../style.css">
+
+    <style>
+        /* DESIGN PORTFOLIO IMAGE PREVIEWS */
+
+        .portfolio-card .portfolio-image {
+            overflow: hidden;
+        }
+
+        .portfolio-card .portfolio-image img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .portfolio-card:hover .portfolio-image img {
+            transform: scale(1.04);
+        }
+
+        .design-actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 20px;
+        }
+
+        .design-download {
+            color: #2f6f4e;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .design-download:hover {
+            color: #214d36;
+            text-decoration: underline;
+        }
+    </style>
+
 </head>
 
 <body>
 
-<!-- DESIGN PORTFOLIO PAGE MASCOT -->
+    <!-- DESIGN PORTFOLIO PAGE MASCOT -->
 
-<div class="page-mascot">
+    <div class="page-mascot">
 
-    <img
-        src="../assets/mascot/poses/dragon-thinking.png"
-        alt="TECHRASSIC dragon mascot"
-    >
+        <img
+            src="../assets/mascot/poses/dragon-thinking.png"
+            alt="TECHRASSIC dragon mascot"
+        >
 
-    <div class="mascot-bubble">
-        Good design starts with a good idea!
-    </div>
-
-</div>
-
-<header class="navbar">
-
-    <div class="container nav-container">
-
-        <a href="../index.html" class="logo">
-            <img src="../assets/logo.png" alt="TECHRASSIC Logo">
-        </a>
-
-        <nav class="nav-links">
-
-            <a href="../index.html">Home</a>
-
-            <a href="../index.html#services">Services</a>
-
-            <a href="index.html">Portfolio</a>
-
-            <a href="../blog/index.html">Blog</a>
-
-            <a href="../contact/index.html">Contact</a>
-
-        </nav>
+        <div class="mascot-bubble">
+            Good design starts with a good idea!
+        </div>
 
     </div>
 
-</header>
 
-<main>
+    <!-- NAVIGATION -->
 
-    <section class="hero">
+    <header class="navbar">
 
-        <div class="container hero-content">
+        <div class="container nav-container">
 
-            <p class="eyebrow">
-                PORTFOLIO • GRAPHIC DESIGN
-            </p>
-
-            <h1>
-                Visuals that<br>
-                <span>speak.</span>
-            </h1>
-
-            <p class="hero-text">
-                A selection of visual work created for
-                brands, creators and digital platforms.
-            </p>
-
-        </div>
-
-    </section>
-
-    <section class="section">
-
-        <div class="container">
-
-            <div class="section-label">
-                DESIGN WORK
-            </div>
-
-            <div class="portfolio-grid">
-
-                <!-- SOCIAL MEDIA DESIGNS -->
-
-                <article class="portfolio-card">
-
-                    <div class="portfolio-image design-bg">
-                        <span>SOCIAL</span>
-                    </div>
-
-                    <div class="portfolio-info">
-
-                        <h3>Social Media Designs</h3>
-
-                        <p>
-                            Creative social media posts designed
-                            to engage audiences and build brands.
-                        </p>
-
-                        <div class="design-actions">
-
-                            <a
-                                href="../assets/samples/techrassic_socialmedia_post.pdf"
-                                target="_blank"
-                                rel="noopener"
-                                class="btn"
-                            >
-                                View PDF →
-                            </a>
-
-                            <a
-                                href="../assets/samples/techrassic_socialmedia_post.pdf"
-                                download
-                                class="design-download"
-                            >
-                                Download
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
-                <!-- POSTER DESIGNS -->
-
-                <article class="portfolio-card">
-
-                    <div class="portfolio-image design-bg">
-                        <span>POSTER</span>
-                    </div>
-
-                    <div class="portfolio-info">
-
-                        <h3>Posters</h3>
-
-                        <p>
-                            Promotional and informational visual
-                            designs created for different purposes.
-                        </p>
-
-                        <div class="design-actions">
-
-                            <a
-                                href="../assets/samples/techrassic_poster_samples.pdf"
-                                target="_blank"
-                                rel="noopener"
-                                class="btn"
-                            >
-                                View PDF →
-                            </a>
-
-                            <a
-                                href="../assets/samples/techrassic_poster_samples.pdf"
-                                download
-                                class="design-download"
-                            >
-                                Download
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
-                <!-- YOUTUBE THUMBNAILS -->
-
-                <article class="portfolio-card">
-
-                    <div class="portfolio-image design-bg">
-                        <span>THUMBNAIL</span>
-                    </div>
-
-                    <div class="portfolio-info">
-
-                        <h3>YouTube Thumbnails</h3>
-
-                        <p>
-                            Attention-grabbing thumbnails designed
-                            for digital video content.
-                        </p>
-
-                        <div class="design-actions">
-
-                            <a
-                                href="../assets/samples/techrassic_youtube_thumbnail.pdf"
-                                target="_blank"
-                                rel="noopener"
-                                class="btn"
-                            >
-                                View PDF →
-                            </a>
-
-                            <a
-                                href="../assets/samples/techrassic_youtube_thumbnail.pdf"
-                                download
-                                class="design-download"
-                            >
-                                Download
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <section class="cta-section">
-
-        <div class="container">
-
-            <p class="eyebrow">
-                NEED A DESIGN?
-            </p>
-
-            <h2>
-                Let's make your
-                <span>idea visible.</span>
-            </h2>
-
-            <a href="../contact/index.html" class="btn btn-light">
-                Start a Project →
+            <a href="../index.html" class="logo">
+                <img
+                    src="../assets/logo.png"
+                    alt="TECHRASSIC Logo"
+                >
             </a>
 
+            <nav class="nav-links">
+
+                <a href="../index.html">Home</a>
+
+                <a href="../index.html#services">
+                    Services
+                </a>
+
+                <a href="index.html">
+                    Portfolio
+                </a>
+
+                <a href="../blog/index.html">
+                    Blog
+                </a>
+
+                <a href="../contact/index.html">
+                    Contact
+                </a>
+
+            </nav>
+
         </div>
 
-    </section>
+    </header>
 
-</main>
 
-<footer>
+    <main>
 
-    <div class="container footer-container">
+        <!-- HERO SECTION -->
 
-        <div class="footer-brand">
+        <section class="hero">
 
-            <img src="../assets/logo.png" alt="TECHRASSIC Logo">
+            <div class="container hero-content">
 
-            <p>
-                Turning Ideas Into Impact.
-            </p>
+                <p class="eyebrow">
+                    PORTFOLIO • GRAPHIC DESIGN
+                </p>
+
+                <h1>
+                    Visuals that<br>
+                    <span>speak.</span>
+                </h1>
+
+                <p class="hero-text">
+                    A selection of visual work created for
+                    brands, creators and digital platforms.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESIGN PORTFOLIO -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <div class="section-label">
+                    DESIGN WORK
+                </div>
+
+                <div class="portfolio-grid">
+
+
+                    <!-- SOCIAL MEDIA DESIGNS -->
+
+                    <article class="portfolio-card">
+
+                        <div class="portfolio-image design-bg">
+
+                            <img
+                                src="../assets/samples/designs.png"
+                                alt="TECHRASSIC social media design samples"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="portfolio-info">
+
+                            <h3>
+                                Social Media Designs
+                            </h3>
+
+                            <p>
+                                Creative social media posts designed
+                                to engage audiences and build brands.
+                            </p>
+
+                            <div class="design-actions">
+
+                                <a
+                                    href="../assets/samples/techrassic_socialmedia_post.pdf"
+                                    target="_blank"
+                                    rel="noopener"
+                                    class="btn"
+                                >
+                                    View PDF →
+                                </a>
+
+                                <a
+                                    href="../assets/samples/techrassic_socialmedia_post.pdf"
+                                    download
+                                    class="design-download"
+                                >
+                                    Download
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- POSTER DESIGNS -->
+
+                    <article class="portfolio-card">
+
+                        <div class="portfolio-image design-bg">
+
+                            <img
+                                src="../assets/samples/posters.png"
+                                alt="TECHRASSIC poster design samples"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="portfolio-info">
+
+                            <h3>
+                                Posters
+                            </h3>
+
+                            <p>
+                                Promotional and informational visual
+                                designs created for different purposes.
+                            </p>
+
+                            <div class="design-actions">
+
+                                <a
+                                    href="../assets/samples/techrassic_poster_samples.pdf"
+                                    target="_blank"
+                                    rel="noopener"
+                                    class="btn"
+                                >
+                                    View PDF →
+                                </a>
+
+                                <a
+                                    href="../assets/samples/techrassic_poster_samples.pdf"
+                                    download
+                                    class="design-download"
+                                >
+                                    Download
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- YOUTUBE THUMBNAILS -->
+
+                    <article class="portfolio-card">
+
+                        <div class="portfolio-image design-bg">
+
+                            <img
+                                src="../assets/samples/thumbnails.png"
+                                alt="TECHRASSIC YouTube thumbnail samples"
+                                loading="lazy"
+                            >
+
+                        </div>
+
+                        <div class="portfolio-info">
+
+                            <h3>
+                                YouTube Thumbnails
+                            </h3>
+
+                            <p>
+                                Attention-grabbing thumbnails designed
+                                for digital video content.
+                            </p>
+
+                            <div class="design-actions">
+
+                                <a
+                                    href="../assets/samples/techrassic_youtube_thumbnail.pdf"
+                                    target="_blank"
+                                    rel="noopener"
+                                    class="btn"
+                                >
+                                    View PDF →
+                                </a>
+
+                                <a
+                                    href="../assets/samples/techrassic_youtube_thumbnail.pdf"
+                                    download
+                                    class="design-download"
+                                >
+                                    Download
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+
+        <section class="cta-section">
+
+            <div class="container">
+
+                <p class="eyebrow">
+                    NEED A DESIGN?
+                </p>
+
+                <h2>
+                    Let's make your
+                    <span>idea visible.</span>
+                </h2>
+
+                <a
+                    href="../contact/index.html"
+                    class="btn btn-light"
+                >
+                    Start a Project →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <img
+                    src="../assets/logo.png"
+                    alt="TECHRASSIC Logo"
+                >
+
+                <p>
+                    Turning Ideas Into Impact.
+                </p>
+
+            </div>
 
         </div>
 
-    </div>
+    </footer>
 
-</footer>
 
-<script src="../script.js"></script>
+    <script src="../script.js"></script>
 
 </body>
 
