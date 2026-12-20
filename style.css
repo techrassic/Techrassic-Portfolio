@@ -2125,3 +2125,28 @@ footer {
     color: #68706b;
     text-align: center;
 }
+
+
+/* DESIGN PORTFOLIO PDF ACTIONS */
+
+.design-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.design-download {
+    color: #2f6f4e;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.design-download:hover {
+    color: #214d36;
+    text-decoration: underline;
+}
+
