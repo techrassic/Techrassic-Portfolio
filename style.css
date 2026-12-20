@@ -2211,3 +2211,22 @@ footer {
 }
 
 
+/* ================= COMPACT CTA SECTION ================= */
+
+.cta-section {
+    padding: 55px 0;
+}
+
+.cta-section h2 {
+    margin-top: 12px;
+    margin-bottom: 22px;
+}
+
+.cta-section .eyebrow {
+    margin-bottom: 10px;
+}
+
+.cta-section .btn {
+    margin-top: 5px;
+}
+
