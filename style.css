@@ -1,127 +1,3 @@
-
-can you  give me code to change the footer part
-Yes! Let's simplify the TECHRASSIC footer and make it shorter, cleaner and more professional.
-
-1. Replace your existing footer HTML
-Find <!-- FOOTER --> in your index.html and replace the entire footer with this:
-
-
-<!-- ================= FOOTER ================= -->
-
-<footer class="site-footer">
-
-    <div class="container footer-bottom">
-
-        <p>
-            © <span id="current-year"></span> TECHRASSIC. All rights reserved.
-        </p>
-
-        <p>
-            Content • Design • Video
-        </p>
-
-    </div>
-
-</footer>
-
-2. Add this CSS at the bottom of style.css
-
-/* ================= TECHRASSIC FOOTER ================= */
-
-.site-footer {
-    padding: 18px 0;
-    background: #214d36;
-    color: #ffffff;
-}
-
-.site-footer .footer-bottom {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-}
-
-.site-footer .footer-bottom p {
-    margin: 0;
-    font-size: 13px;
-    color: #ffffff;
-}
-
-/* Mobile Footer */
-
-@media (max-width: 600px) {
-
-    .site-footer .footer-bottom {
-        flex-direction: column;
-        justify-content: center;
-        text-align: center;
-        gap: 8px;
-    }
-
-}
-
-3. Automatic copyright year
-Keep this in your existing script.js:
-
-const yearElement = document.getElementById("current-year");
-
-if (yearElement) {
-    yearElement.textContent = new Date().getFullYear();
-}
-
-Final footer layout
-© 2026 TECHRASSIC. All rights reserved.
-
-Content • Design • Video
-
-This removes the footer logo, tagline and navigation links while keeping your brand colours and copyright information.
-
-
-Pasted text(20261222-144035).txt
-Document
-css code
-
-can you change it give me complete code
-I've updated your complete TECHRASSIC CSS file, keeping your existing styling and functionality intact.
-
-Updated CSS ready
- Download complete updated style.css
-
-Changes made
-Removed the old footer logo and navigation styling.
-
-Added the compact green footer (#214d36).
-
-Copyright and Content • Design • Video appear on one line on desktop.
-
-Both lines are centred on mobile.
-
-Reduced footer height and spacing.
-
-Preserved your existing navbar, burger menu, dragon animations, hero, portfolio, services and other styling.
-
-Kept your compact CTA styling.
-
-How to use it
-Download the CSS file.
-
-Rename it to style.css.
-
-Replace your existing style.css in your GitHub repository.
-
-Commit and push the changes.
-
-Important: Your index.html footer must use the site-footer class from the previous code for these new footer styles to apply.
-
-
-techrassic-style-updated.css
-
-
-Chat paused until usage resets tomorrow at 1:05 AM
-You’ve reached the limit for chats that include files or images. Start a new text-only chat or upgrade to continue now.
-
-
-
 /* =========================================================
    TECHRASSIC
    Global Stylesheet
@@ -1156,77 +1032,26 @@ a {
 
 
 /* =========================================================
-   FOOTER
+   COMPACT TECHRASSIC FOOTER
 ========================================================= */
 
-footer {
-    background: var(--black);
-
+.site-footer {
+    background: var(--green-dark);
     color: var(--white);
-
-    padding: 40px 0 20px;
+    padding: 18px 0;
 }
 
-.footer-container {
+.site-footer .footer-bottom {
     display: flex;
-
     justify-content: space-between;
-
-    gap: 40px;
-}
-
-.footer-brand img {
-    width: 120px;
-
-    margin-bottom: 8px;
-}
-
-.footer-brand p {
-    color: #9da49e;
-
-    font-size: 13px;
-}
-
-.footer-links {
-    display: flex;
-
-    gap: 18px;
-
-    flex-wrap: wrap;
-
     align-items: center;
+    gap: 15px;
 }
 
-.footer-links a {
-    color: #d4d8d5;
-
+.site-footer .footer-bottom p {
+    margin: 0;
+    color: var(--white);
     font-size: 13px;
-
-    transition: color 0.2s ease;
-}
-
-.footer-links a:hover {
-    color: var(--green-light);
-}
-
-.footer-bottom {
-    display: flex;
-
-    justify-content: space-between;
-
-    gap: 20px;
-
-    border-top: 1px solid #303530;
-
-    margin-top: 30px;
-
-    padding-top: 15px;
-}
-
-.footer-bottom p {
-    color: #7f8781;
-
-    font-size: 12px;
 }
 
 
@@ -1876,34 +1701,21 @@ footer {
     }
 
 
-    /* ---------- FOOTER ---------- */
+    /* ---------- COMPACT FOOTER ---------- */
 
-    footer {
-        padding: 32px 0 16px;
+    .site-footer {
+        padding: 16px 0;
     }
 
-    .footer-container {
+    .site-footer .footer-bottom {
         flex-direction: column;
-
-        gap: 25px;
-    }
-
-    .footer-brand img {
-        width: 110px;
-    }
-
-    .footer-links {
-        gap: 14px;
-    }
-
-    .footer-bottom {
-        flex-direction: column;
-
+        justify-content: center;
+        text-align: center;
         gap: 6px;
+    }
 
-        margin-top: 25px;
-
-        padding-top: 12px;
+    .site-footer .footer-bottom p {
+        font-size: 12px;
     }
 }
 
